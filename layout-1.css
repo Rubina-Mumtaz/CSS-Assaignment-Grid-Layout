@@ -1,0 +1,95 @@
+/* Font setup */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f7c99e; /* Image ka background color */
+    color: #555;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Typography */
+.main-title {
+    font-size: 36px;
+    color: #4a4a4a;
+    margin-bottom: 10px;
+}
+
+.divider {
+    border: 0;
+    border-top: 1px solid #fff;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #4a4a4a;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 14px;
+    color: #666;
+}
+
+/* Featured Section (First Image Layout) */
+.featured-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.featured-section .image-box {
+    flex: 1;
+}
+
+.featured-section .content-box {
+    flex: 1;
+}
+
+/* Grid Section (Second Image Layout) */
+.grid-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Common Image Styling */
+.image-box img {
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid #fff;
+    display: block;
+}
+
+.card .image-box {
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    font-size: 22px;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+    .featured-section {
+        flex-direction: column;
+    }
+    
+    .grid-section {
+        grid-template-columns: 1fr;
+    }
+}

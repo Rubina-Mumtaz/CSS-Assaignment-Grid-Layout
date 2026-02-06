@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff;
+    padding: 20px 50px;
+    font-family: 'Helvetica', sans-serif;
+}
+/* Header Styling */
+.nav-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0 40px 0;
+}
+
+.logo img {
+    height: 50px; /* Adjust logo size */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Masonry Grid Layout */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-auto-rows: 120px; /* Base row height */
+    grid-auto-flow: dense;
+    gap: 15px;
+}
+
+.grid-item {
+    width: 100%;
+    height: 100%;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image ko stretch hone se bachata hai */
+    display: block;
+}
+
+/* Controlling sizes of specific images */
+.grid-item.tall {
+    grid-row: span 2; /* Do rows ki height */
+}
+
+.grid-item.wide {
+    grid-column: span 2; /* Do columns ki width */
+}
+
+.grid-item.big {
+    grid-row: span 3;
+}
+
+/* Hover Effect */
+.grid-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
